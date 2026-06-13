@@ -1,0 +1,144 @@
+.insights-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.insights {
+  flex: 1;
+  width: 65%;
+  margin: auto;
+  margin-top: 30px;
+  padding: 20px;
+  color: var(--green);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.insights h1 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+.insights h2 {
+  margin-top: 50px;
+  font-weight: 400;
+}
+
+.back-button {
+  align-self: flex-start;
+  float: left;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--green);
+  cursor: pointer;
+}
+
+.insights-empty {
+  font-size: 1.2rem;
+  font-weight: 300;
+  margin-top: 60px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background2);
+  border-radius: 10px;
+  padding: 30px 20px;
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-value {
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: var(--green2);
+}
+
+.stat-value.overdue {
+  color: var(--red);
+}
+
+.stat-label {
+  margin-top: 8px;
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+/* Last 7 days bar chart */
+.recap-chart {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  max-width: 600px;
+  margin: 20px auto 0;
+}
+
+.recap-bar-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.recap-bar-track {
+  width: 100%;
+  height: 160px;
+  background-color: var(--background2);
+  border-radius: 6px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.recap-bar-fill {
+  width: 100%;
+  background-color: var(--green2);
+  border-radius: 6px 6px 0 0;
+  transition: height 0.4s ease-in-out;
+}
+
+.recap-bar-label {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-weight: 300;
+}
+
+.recap-bar-pct {
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: var(--green2);
+}
+
+@media (max-width: 768px) {
+  .insights {
+    width: 90%;
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

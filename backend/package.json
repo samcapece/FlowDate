@@ -1,0 +1,12 @@
+{
+  "name": "flowdate-backend",
+  "version": "1.0.0",
+  "description": "Minimal Express server that serves the FlowDate frontend.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

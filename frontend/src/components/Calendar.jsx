@@ -88,6 +88,13 @@ function Calendar() {
   return (
     <div className="calendar-wrapper">
       <div className="calendar">
+        {/* Top navigation */}
+        <div className="calendar-nav">
+          <button className="insights-link" onClick={() => navigate('/insights')}>
+            Insights
+          </button>
+        </div>
+
         {/* Calendar Header */}
         <div className="calendar-header">
           <button onClick={goToPreviousMonth}>

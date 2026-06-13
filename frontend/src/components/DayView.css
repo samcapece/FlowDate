@@ -103,7 +103,7 @@
 
   /* Highlight task on hover */
   .task-list li:hover {
-    background-color: rgb(104, 104, 104);
+    background-color: var(--hover-row);
     opacity: 0.8;
   }
 
